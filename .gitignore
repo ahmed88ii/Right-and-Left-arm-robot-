@@ -1,0 +1,33 @@
+# ---- MATLAB ---------------------------------------------------------------
+*.asv
+*.m~
+*.mlx.bak
+*.autosave
+slprj/
+codegen/
+matlab/checkpoints/
+matlab/trained_models/
+results/*.gif
+results/*.mat
+results/*.png
+
+# ---- Simulink / Simscape --------------------------------------------------
+*.slxc
+*.mex*
+*.rtwgen
+*.tlc
+
+# ---- Arduino IDE ----------------------------------------------------------
+*.hex
+build/
+libraries/
+.arduino15/
+
+# ---- OS / editor ----------------------------------------------------------
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+__pycache__/
