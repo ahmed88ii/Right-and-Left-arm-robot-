@@ -1,7 +1,7 @@
 /**
  * left_arm_control.ino — Left arm servo controller (traffic-guard trajectory).
  *
- * Author  : Ahmed Abdelkader (ID: 2004439)
+ * Author  : Ahmed Abdelkader
  * Project : Right & Left Arm Robot — MATLAB/Simscape + Arduino
  * Date    : 2024
  * License : MIT

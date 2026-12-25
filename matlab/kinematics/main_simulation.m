@@ -2,7 +2,7 @@
 % =========================================================================
 % Main entry point: simulate and visualise the right & left arm robot.
 %
-% Author      : Ahmed Abdelkader (ID: 2004439)
+% Author      : Ahmed Abdelkader
 % Project     : Right & Left Arm Robot — MATLAB/Simscape + Arduino
 % Date        : 2024
 % License     : MIT
@@ -30,7 +30,7 @@ addpath(genpath(fullfile(fileparts(mfilename('fullpath')), '..')));
 
 fprintf('=====================================================\n');
 fprintf('  Right & Left Arm Robot — Main Simulation\n');
-fprintf('  Author: Ahmed Abdelkader (2004439)\n');
+fprintf('  Author: Ahmed Abdelkader\n');
 fprintf('=====================================================\n\n');
 
 DT = 0.02;   % 50 Hz simulation rate

@@ -1,7 +1,7 @@
 function J = drev_roots_fn_inv(theta, ~)
 % drev_roots_fn_inv.m  Analytical Jacobian of the forward kinematics residuals.
 %
-% Author      : Ahmed Abdelkader (ID: 2004439)
+% Author      : Ahmed Abdelkader
 % Project     : Right & Left Arm Robot — MATLAB/Simscape + Arduino
 % Date        : 2024
 % License     : MIT

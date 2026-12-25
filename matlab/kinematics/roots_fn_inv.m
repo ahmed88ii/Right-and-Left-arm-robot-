@@ -1,7 +1,7 @@
 function F = roots_fn_inv(theta, target)
 % roots_fn_inv.m  Forward kinematics residual equations for the 3-DOF arm.
 %
-% Author      : Ahmed Abdelkader (ID: 2004439)
+% Author      : Ahmed Abdelkader
 % Project     : Right & Left Arm Robot — MATLAB/Simscape + Arduino
 % Date        : 2024
 % License     : MIT

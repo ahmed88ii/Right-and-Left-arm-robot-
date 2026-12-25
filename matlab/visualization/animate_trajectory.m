@@ -1,7 +1,7 @@
 function animate_trajectory(theta_traj, L, title_str, gif_filename)
 % animate_trajectory.m  Animate the arm moving through a pre-computed trajectory.
 %
-% Author      : Ahmed Abdelkader (ID: 2004439)
+% Author      : Ahmed Abdelkader
 % Project     : Right & Left Arm Robot — MATLAB/Simscape + Arduino
 % Date        : 2024
 % License     : MIT

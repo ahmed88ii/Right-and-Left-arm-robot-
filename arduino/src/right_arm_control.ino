@@ -1,7 +1,7 @@
 /**
  * right_arm_control.ino — Right arm servo controller (flag-waving trajectory).
  *
- * Author  : Ahmed Abdelkader (ID: 2004439)
+ * Author  : Ahmed Abdelkader
  * Project : Right & Left Arm Robot — MATLAB/Simscape + Arduino
  * Date    : 2024
  * License : MIT

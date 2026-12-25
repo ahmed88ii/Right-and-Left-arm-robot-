@@ -1,7 +1,9 @@
 # Right & Left Arm Robot
 
-**Author:** Ahmed Abdelkader (ID: 2004439)  
-**Team Member:** Abdelrahman Osama (ID: 2000305)  
+**Author:** Ahmed Abdelkader
+
+**Team Member:** Abdelrahman Osama
+
 **License:** MIT | **Platform:** MATLAB R2022+ | Arduino IDE 2.x
 
 > A dual-arm robotic system with **three degrees of freedom per arm**,
@@ -80,10 +82,10 @@
 
 ## Team Members
 
-| Name | Student ID | Role |
-|------|-----------|------|
-| **Ahmed Abdelkader** | 2004439 | Lead: kinematics, firmware, simulation |
-| **Abdelrahman Osama** | 2000305 | Mechanical design, Simscape, testing |
+| Name | Role |
+|------|------|
+| **Ahmed Abdelkader** | Lead: kinematics, firmware, simulation |
+| **Abdelrahman Osama** | Mechanical design, Simscape, testing |
 
 ---
 

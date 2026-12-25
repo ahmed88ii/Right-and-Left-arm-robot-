@@ -1,7 +1,7 @@
 function plot_arm_3d(theta, L, title_str)
 % plot_arm_3d.m  Draw the 3-DOF arm configuration in 3D.
 %
-% Author      : Ahmed Abdelkader (ID: 2004439)
+% Author      : Ahmed Abdelkader
 % Project     : Right & Left Arm Robot — MATLAB/Simscape + Arduino
 % Date        : 2024
 % License     : MIT

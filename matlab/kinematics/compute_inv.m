@@ -1,7 +1,7 @@
 function [theta, converged, iters] = compute_inv(target, theta0, tol, max_iter)
 % compute_inv.m  Inverse kinematics via Newton-Raphson for a 3-DOF robot arm.
 %
-% Author      : Ahmed Abdelkader (ID: 2004439)
+% Author      : Ahmed Abdelkader
 % Project     : Right & Left Arm Robot — MATLAB/Simscape + Arduino
 % Date        : 2024
 % License     : MIT

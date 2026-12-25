@@ -1,7 +1,7 @@
 function [theta_traj, pos_traj, t_vec] = trajectory_generator(waypoints, motion_type, dt)
 % trajectory_generator.m  Generate smooth joint-space trajectories for the arm.
 %
-% Author      : Ahmed Abdelkader (ID: 2004439)
+% Author      : Ahmed Abdelkader
 % Project     : Right & Left Arm Robot — MATLAB/Simscape + Arduino
 % Date        : 2024
 % License     : MIT
